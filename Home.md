@@ -1,0 +1,1 @@
+Welcome to the benja2998/batch wiki! You may find all kinds of info about the compiler here.
