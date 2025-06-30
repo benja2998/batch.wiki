@@ -1,1 +1,0 @@
-Copyright (c) benja2998/batch contributors
